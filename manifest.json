@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-28T11:24:00.239Z",
+  "generated_at": "2026-11-29T11:32:52.051Z",
   "org": "storytold",
   "apps": [
     {
@@ -15,12 +15,12 @@
     {
       "id": "filmcraft",
       "title": "FilmCraft",
-      "version": "0.20.1",
-      "tag": "v0.20.1",
+      "version": "0.21.0",
+      "tag": "v0.21.0",
       "path": "./filmcraft/",
-      "updated_at": "2026-11-12T10:40:30.358Z",
-      "published_at": "2026-11-12T00:26:09Z",
-      "release": "https://github.com/storytold/filmcraft/releases/tag/v0.20.1"
+      "updated_at": "2026-11-29T11:32:52.051Z",
+      "published_at": "2026-11-28T22:33:36Z",
+      "release": "https://github.com/storytold/filmcraft/releases/tag/v0.21.0"
     },
     {
       "id": "vectorcraft",
@@ -35,12 +35,12 @@
     {
       "id": "lightcraft",
       "title": "LightCraft",
-      "version": "0.21.1",
-      "tag": "v0.21.1",
+      "version": "0.22.0",
+      "tag": "v0.22.0",
       "path": "./lightcraft/",
-      "updated_at": "2026-11-12T10:40:30.358Z",
-      "published_at": "2026-11-12T05:08:23Z",
-      "release": "https://github.com/storytold/lightcraft/releases/tag/v0.21.1"
+      "updated_at": "2026-11-29T11:32:52.051Z",
+      "published_at": "2026-11-28T21:39:38Z",
+      "release": "https://github.com/storytold/lightcraft/releases/tag/v0.22.0"
     },
     {
       "id": "pdfcraft",
@@ -55,22 +55,22 @@
     {
       "id": "effectcraft",
       "title": "EffectCraft",
-      "version": "0.25.1",
-      "tag": "v0.25.1",
+      "version": "0.26.0",
+      "tag": "v0.26.0",
       "path": "./effectcraft/",
-      "updated_at": "2026-11-24T13:18:59.656Z",
-      "published_at": "2026-11-23T21:25:21Z",
-      "release": "https://github.com/storytold/effectcraft/releases/tag/v0.25.1"
+      "updated_at": "2026-11-29T11:32:52.051Z",
+      "published_at": "2026-11-29T09:09:26Z",
+      "release": "https://github.com/storytold/effectcraft/releases/tag/v0.26.0"
     },
     {
       "id": "designcraft",
       "title": "DesignCraft",
-      "version": "0.21.1",
-      "tag": "v0.21.1",
+      "version": "0.22.0",
+      "tag": "v0.22.0",
       "path": "./designcraft/",
-      "updated_at": "2026-11-24T13:18:59.656Z",
-      "published_at": "2026-11-23T20:22:22Z",
-      "release": "https://github.com/storytold/designcraft/releases/tag/v0.21.1"
+      "updated_at": "2026-11-29T11:32:52.051Z",
+      "published_at": "2026-11-28T21:18:29Z",
+      "release": "https://github.com/storytold/designcraft/releases/tag/v0.22.0"
     },
     {
       "id": "figcraft",
@@ -95,42 +95,42 @@
     {
       "id": "soundcraft",
       "title": "SoundCraft",
-      "version": "0.20.1",
-      "tag": "v0.20.1",
+      "version": "0.21.0",
+      "tag": "v0.21.0",
       "path": "./soundcraft/",
-      "updated_at": "2026-11-12T10:40:30.358Z",
-      "published_at": "2026-11-12T00:57:13Z",
-      "release": "https://github.com/storytold/soundcraft/releases/tag/v0.20.1"
+      "updated_at": "2026-11-29T11:32:52.051Z",
+      "published_at": "2026-11-29T07:39:09Z",
+      "release": "https://github.com/storytold/soundcraft/releases/tag/v0.21.0"
     },
     {
       "id": "deckcraft",
       "title": "DeckCraft",
-      "version": "0.19.1",
-      "tag": "v0.19.1",
+      "version": "0.20.0",
+      "tag": "v0.20.0",
       "path": "./deckcraft/",
-      "updated_at": "2026-11-26T11:55:34.032Z",
-      "published_at": "2026-11-25T19:29:37Z",
-      "release": "https://github.com/storytold/deckcraft/releases/tag/v0.19.1"
+      "updated_at": "2026-11-29T11:32:52.051Z",
+      "published_at": "2026-11-28T20:55:59Z",
+      "release": "https://github.com/storytold/deckcraft/releases/tag/v0.20.0"
     },
     {
       "id": "cadcraft",
       "title": "CadCraft",
-      "version": "0.20.1",
-      "tag": "v0.20.1",
+      "version": "0.21.0",
+      "tag": "v0.21.0",
       "path": "./cadcraft/",
-      "updated_at": "2026-11-12T10:40:30.358Z",
-      "published_at": "2026-11-12T00:23:37Z",
-      "release": "https://github.com/storytold/cadcraft/releases/tag/v0.20.1"
+      "updated_at": "2026-11-29T11:32:52.051Z",
+      "published_at": "2026-11-28T21:31:59Z",
+      "release": "https://github.com/storytold/cadcraft/releases/tag/v0.21.0"
     },
     {
       "id": "gridcraft",
       "title": "GridCraft",
-      "version": "0.19.1",
-      "tag": "v0.19.1",
+      "version": "0.20.0",
+      "tag": "v0.20.0",
       "path": "./gridcraft/",
-      "updated_at": "2026-11-12T10:40:30.358Z",
-      "published_at": "2026-11-12T00:06:29Z",
-      "release": "https://github.com/storytold/gridcraft/releases/tag/v0.19.1"
+      "updated_at": "2026-11-29T11:32:52.051Z",
+      "published_at": "2026-11-29T04:23:55Z",
+      "release": "https://github.com/storytold/gridcraft/releases/tag/v0.20.0"
     }
   ]
 }

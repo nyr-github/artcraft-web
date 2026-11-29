@@ -10,14 +10,14 @@
     "updated_at": "2026-11-12T10:40:30.358Z"
   },
   "filmcraft": {
-    "version": "0.20.1",
-    "tag": "v0.20.1",
-    "asset": "filmcraft-web-0.20.1.zip",
-    "url": "https://github.com/storytold/filmcraft/releases/download/v0.20.1/filmcraft-web-0.20.1.zip",
-    "size": 15630847,
-    "release_html": "https://github.com/storytold/filmcraft/releases/tag/v0.20.1",
-    "published_at": "2026-11-12T00:26:09Z",
-    "updated_at": "2026-11-12T10:40:30.358Z"
+    "version": "0.21.0",
+    "tag": "v0.21.0",
+    "asset": "filmcraft-web-0.21.0.zip",
+    "url": "https://github.com/storytold/filmcraft/releases/download/v0.21.0/filmcraft-web-0.21.0.zip",
+    "size": 23520826,
+    "release_html": "https://github.com/storytold/filmcraft/releases/tag/v0.21.0",
+    "published_at": "2026-11-28T22:33:36Z",
+    "updated_at": "2026-11-29T11:32:52.051Z"
   },
   "vectorcraft": {
     "version": "0.24.1",
@@ -30,14 +30,14 @@
     "updated_at": "2026-11-12T10:40:30.358Z"
   },
   "lightcraft": {
-    "version": "0.21.1",
-    "tag": "v0.21.1",
-    "asset": "lightcraft-web-0.21.1.zip",
-    "url": "https://github.com/storytold/lightcraft/releases/download/v0.21.1/lightcraft-web-0.21.1.zip",
-    "size": 74569049,
-    "release_html": "https://github.com/storytold/lightcraft/releases/tag/v0.21.1",
-    "published_at": "2026-11-12T05:08:23Z",
-    "updated_at": "2026-11-12T10:40:30.358Z"
+    "version": "0.22.0",
+    "tag": "v0.22.0",
+    "asset": "lightcraft-web-0.22.0.zip",
+    "url": "https://github.com/storytold/lightcraft/releases/download/v0.22.0/lightcraft-web-0.22.0.zip",
+    "size": 79720557,
+    "release_html": "https://github.com/storytold/lightcraft/releases/tag/v0.22.0",
+    "published_at": "2026-11-28T21:39:38Z",
+    "updated_at": "2026-11-29T11:32:52.051Z"
   },
   "pdfcraft": {
     "version": "0.22.0",
@@ -50,24 +50,24 @@
     "updated_at": "2026-11-23T11:50:39.438Z"
   },
   "effectcraft": {
-    "version": "0.25.1",
-    "tag": "v0.25.1",
-    "asset": "effectcraft-web-0.25.1.zip",
-    "url": "https://github.com/storytold/effectcraft/releases/download/v0.25.1/effectcraft-web-0.25.1.zip",
-    "size": 24827875,
-    "release_html": "https://github.com/storytold/effectcraft/releases/tag/v0.25.1",
-    "published_at": "2026-11-23T21:25:21Z",
-    "updated_at": "2026-11-24T13:18:59.656Z"
+    "version": "0.26.0",
+    "tag": "v0.26.0",
+    "asset": "effectcraft-web-0.26.0.zip",
+    "url": "https://github.com/storytold/effectcraft/releases/download/v0.26.0/effectcraft-web-0.26.0.zip",
+    "size": 28492575,
+    "release_html": "https://github.com/storytold/effectcraft/releases/tag/v0.26.0",
+    "published_at": "2026-11-29T09:09:26Z",
+    "updated_at": "2026-11-29T11:32:52.051Z"
   },
   "designcraft": {
-    "version": "0.21.1",
-    "tag": "v0.21.1",
-    "asset": "designcraft-web-0.21.1.zip",
-    "url": "https://github.com/storytold/designcraft/releases/download/v0.21.1/designcraft-web-0.21.1.zip",
-    "size": 32173938,
-    "release_html": "https://github.com/storytold/designcraft/releases/tag/v0.21.1",
-    "published_at": "2026-11-23T20:22:22Z",
-    "updated_at": "2026-11-24T13:18:59.656Z"
+    "version": "0.22.0",
+    "tag": "v0.22.0",
+    "asset": "designcraft-web-0.22.0.zip",
+    "url": "https://github.com/storytold/designcraft/releases/download/v0.22.0/designcraft-web-0.22.0.zip",
+    "size": 32451081,
+    "release_html": "https://github.com/storytold/designcraft/releases/tag/v0.22.0",
+    "published_at": "2026-11-28T21:18:29Z",
+    "updated_at": "2026-11-29T11:32:52.051Z"
   },
   "figcraft": {
     "version": "0.18.1",
@@ -90,43 +90,43 @@
     "updated_at": "2026-11-26T11:55:34.032Z"
   },
   "soundcraft": {
-    "version": "0.20.1",
-    "tag": "v0.20.1",
-    "asset": "soundcraft-web-0.20.1.zip",
-    "url": "https://github.com/storytold/soundcraft/releases/download/v0.20.1/soundcraft-web-0.20.1.zip",
-    "size": 7179733,
-    "release_html": "https://github.com/storytold/soundcraft/releases/tag/v0.20.1",
-    "published_at": "2026-11-12T00:57:13Z",
-    "updated_at": "2026-11-12T10:40:30.358Z"
+    "version": "0.21.0",
+    "tag": "v0.21.0",
+    "asset": "soundcraft-web-0.21.0.zip",
+    "url": "https://github.com/storytold/soundcraft/releases/download/v0.21.0/soundcraft-web-0.21.0.zip",
+    "size": 11978345,
+    "release_html": "https://github.com/storytold/soundcraft/releases/tag/v0.21.0",
+    "published_at": "2026-11-29T07:39:09Z",
+    "updated_at": "2026-11-29T11:32:52.051Z"
   },
   "deckcraft": {
-    "version": "0.19.1",
-    "tag": "v0.19.1",
-    "asset": "deckcraft-web-0.19.1.zip",
-    "url": "https://github.com/storytold/deckcraft/releases/download/v0.19.1/deckcraft-web-0.19.1.zip",
-    "size": 12463655,
-    "release_html": "https://github.com/storytold/deckcraft/releases/tag/v0.19.1",
-    "published_at": "2026-11-25T19:29:37Z",
-    "updated_at": "2026-11-26T11:55:34.032Z"
+    "version": "0.20.0",
+    "tag": "v0.20.0",
+    "asset": "deckcraft-web-0.20.0.zip",
+    "url": "https://github.com/storytold/deckcraft/releases/download/v0.20.0/deckcraft-web-0.20.0.zip",
+    "size": 14201850,
+    "release_html": "https://github.com/storytold/deckcraft/releases/tag/v0.20.0",
+    "published_at": "2026-11-28T20:55:59Z",
+    "updated_at": "2026-11-29T11:32:52.051Z"
   },
   "cadcraft": {
-    "version": "0.20.1",
-    "tag": "v0.20.1",
-    "asset": "cadcraft-web-0.20.1.zip",
-    "url": "https://github.com/storytold/cadcraft/releases/download/v0.20.1/cadcraft-web-0.20.1.zip",
-    "size": 11420690,
-    "release_html": "https://github.com/storytold/cadcraft/releases/tag/v0.20.1",
-    "published_at": "2026-11-12T00:23:37Z",
-    "updated_at": "2026-11-12T10:40:30.358Z"
+    "version": "0.21.0",
+    "tag": "v0.21.0",
+    "asset": "cadcraft-web-0.21.0.zip",
+    "url": "https://github.com/storytold/cadcraft/releases/download/v0.21.0/cadcraft-web-0.21.0.zip",
+    "size": 17897992,
+    "release_html": "https://github.com/storytold/cadcraft/releases/tag/v0.21.0",
+    "published_at": "2026-11-28T21:31:59Z",
+    "updated_at": "2026-11-29T11:32:52.051Z"
   },
   "gridcraft": {
-    "version": "0.19.1",
-    "tag": "v0.19.1",
-    "asset": "gridcraft-web-0.19.1.zip",
-    "url": "https://github.com/storytold/gridcraft/releases/download/v0.19.1/gridcraft-web-0.19.1.zip",
-    "size": 9679862,
-    "release_html": "https://github.com/storytold/gridcraft/releases/tag/v0.19.1",
-    "published_at": "2026-11-12T00:06:29Z",
-    "updated_at": "2026-11-12T10:40:30.358Z"
+    "version": "0.20.0",
+    "tag": "v0.20.0",
+    "asset": "gridcraft-web-0.20.0.zip",
+    "url": "https://github.com/storytold/gridcraft/releases/download/v0.20.0/gridcraft-web-0.20.0.zip",
+    "size": 14452431,
+    "release_html": "https://github.com/storytold/gridcraft/releases/tag/v0.20.0",
+    "published_at": "2026-11-29T04:23:55Z",
+    "updated_at": "2026-11-29T11:32:52.051Z"
   }
 }

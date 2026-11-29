@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-28T11:24:00.239Z",
+  "generated_at": "2026-11-29T11:32:52.051Z",
   "apps": [
     {
       "id": "photocraft",
@@ -11,8 +11,8 @@
     {
       "id": "filmcraft",
       "name": "FilmCraft",
-      "version": "0.20.1",
-      "date": "2026-11-12",
+      "version": "0.21.0",
+      "date": "2026-11-29",
       "url": "https://nyr-github.github.io/artcraft-web/filmcraft/"
     },
     {
@@ -25,8 +25,8 @@
     {
       "id": "lightcraft",
       "name": "LightCraft",
-      "version": "0.21.1",
-      "date": "2026-11-12",
+      "version": "0.22.0",
+      "date": "2026-11-29",
       "url": "https://nyr-github.github.io/artcraft-web/lightcraft/"
     },
     {
@@ -39,15 +39,15 @@
     {
       "id": "effectcraft",
       "name": "EffectCraft",
-      "version": "0.25.1",
-      "date": "2026-11-24",
+      "version": "0.26.0",
+      "date": "2026-11-29",
       "url": "https://nyr-github.github.io/artcraft-web/effectcraft/"
     },
     {
       "id": "designcraft",
       "name": "DesignCraft",
-      "version": "0.21.1",
-      "date": "2026-11-24",
+      "version": "0.22.0",
+      "date": "2026-11-29",
       "url": "https://nyr-github.github.io/artcraft-web/designcraft/"
     },
     {
@@ -67,29 +67,29 @@
     {
       "id": "soundcraft",
       "name": "SoundCraft",
-      "version": "0.20.1",
-      "date": "2026-11-12",
+      "version": "0.21.0",
+      "date": "2026-11-29",
       "url": "https://nyr-github.github.io/artcraft-web/soundcraft/"
     },
     {
       "id": "deckcraft",
       "name": "DeckCraft",
-      "version": "0.19.1",
-      "date": "2026-11-26",
+      "version": "0.20.0",
+      "date": "2026-11-29",
       "url": "https://nyr-github.github.io/artcraft-web/deckcraft/"
     },
     {
       "id": "cadcraft",
       "name": "CadCraft",
-      "version": "0.20.1",
-      "date": "2026-11-12",
+      "version": "0.21.0",
+      "date": "2026-11-29",
       "url": "https://nyr-github.github.io/artcraft-web/cadcraft/"
     },
     {
       "id": "gridcraft",
       "name": "GridCraft",
-      "version": "0.19.1",
-      "date": "2026-11-12",
+      "version": "0.20.0",
+      "date": "2026-11-29",
       "url": "https://nyr-github.github.io/artcraft-web/gridcraft/"
     }
   ]
